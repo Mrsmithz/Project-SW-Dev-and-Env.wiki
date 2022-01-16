@@ -48,7 +48,8 @@ Task สามารถ Upload รูปได้จากหลายที่�
 
 ***
 
-# Tool 3
+# Slack
+<img src="https://e7.pngegg.com/pngimages/405/954/png-clipart-slack-logo-organization-messaging-apps-others-miscellaneous-text.png" height="200">
 # Tool 4
 # Tool ที่กลุ่มเราเลือกใช้
 
