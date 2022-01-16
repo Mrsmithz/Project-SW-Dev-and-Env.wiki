@@ -1,5 +1,5 @@
 # Week 1 - Project Management tools
-เลือก 3 Tools จากด้านล่างหรือมากกว่ามารีวิวและเลือก 1 Tools ในการใช้งานในโปรเจค
+เลือก 3 Tools จากด้านล่างหรือมากกว่ามารีวิวและเลือก 1 Tool ในการใช้งานในโปรเจค
 1. asana
 2. trello
 3. atlassian
