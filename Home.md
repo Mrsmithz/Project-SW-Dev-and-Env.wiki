@@ -1,9 +1,11 @@
 # Member
-1. นายชวิน โล่ห์รัตนเสน่ห์ รหัสนักศึกษา 62070045
-2. นายณัฐวัฒน์ สามสี รหัสนักศึกษา 62070067
-3. นายเดชพนต์ นุ่นเสน รหัสนักศึกษา 62070070
-4. นายธีรภัทร์ บุญช่วยแล้ว รหัสนักศึกษา 62070096
-5. นายวรรธนะ วงศ์วัฒนอนันต์ รหัสนักศึกษา 62070165
+| ชื่อ-นามสกุล  | รหัสนักศึกษา | Github |
+| ------------- | ------------- | ------------- |
+|  นายชวิน โล่ห์รัตนเสน่ห์ | 62070045  | [Fyefee](https://github.com/Fyefee) |
+|  นายณัฐวัฒน์ สามสี | 62070067  | [NattawatSs9](https://github.com/NattawatSs9) |
+|  นายเดชพนต์ นุ่นเสน | 62070070  | [Mrsmithz](https://github.com/Mrsmithz) |
+|  นายธีรภัทร์ บุญช่วยแล้ว | 62070096  | [TeerapatEarth](https://github.com/TeerapatEarth) |
+|  นายวรรธนะ วงศ์วัฒนอนันต์ | 62070165  | [gwattana](https://github.com/gwattana) |
 
 # Assignments
 * [Week 1](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/week1)
