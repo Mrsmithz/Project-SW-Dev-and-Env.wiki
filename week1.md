@@ -49,7 +49,8 @@ Task สามารถ Upload รูปได้จากหลายที่�
 ***
 
 # Slack
-<img src="https://e7.pngegg.com/pngimages/405/954/png-clipart-slack-logo-organization-messaging-apps-others-miscellaneous-text.png" height="200">
+<img src="https://logos-world.net/wp-content/uploads/2020/10/Slack-Logo-700x394.png" height="200">
+
 # Tool 4
 # Tool ที่กลุ่มเราเลือกใช้
 
