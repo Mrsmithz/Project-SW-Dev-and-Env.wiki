@@ -92,10 +92,13 @@ UI ค่อนข้างเรียบง่าย ไม่ซับซ้�
 > ### เหตุผลที่เลือกใช้
 1. ใช้งานง่าย ไม่เสียเวลาเรียนรู้เครื่องมือ
 UI ของ Trello เป็นรูปแบบ Kanban board ซึ่งหมายถึงข้อมูลที่เรียงเป็นแถวเรียงจากซ้ายไปขวา โดยแบ่งเป็นกลุ่มย่อยๆ 3 กลุ่มคือ To do Doing และ Done
+<img src="https://www.itdigitserve.com/wp-content/uploads/2020/04/trello-dac.png" height="200">
 2. ใช้งานง่ายแม้จะใช้บนโทรศัพท์มือถือ
 UI ของ Trello รองรับการทำ Responsive ทำให้ใช้ง่ายไม่ว่าจะใช้บนอุปกรณ์ไหน
+<img src="https://images-ext-1.discordapp.net/external/gB_-y6eQPkWNrHI41Zi7XZhKhEKwotgy36Bqnb0VeYY/https/mir-s3-cdn-cf.behance.net/project_modules/1400/778b4473606363.5c0f5125e6b30.png" height="200">
 3. ประสานงานกันได้ง่าย
 ในแต่ละส่วนสามารถพูดคุย แสดงความคิดเห็นได้ง่าย ทำให้สามารถตัดสินใจและแก้ไขงานส่วนๆนั้นได้ทันที
+<img src="https://images-ext-1.discordapp.net/external/csb3eSS8-aOnXh3NKfBynx2hqwzKgCi7bBerxlhbMWY/https/d33v4339jhl8k0.cloudfront.net/docs/assets/545804d8e4b09c5ca72525ce/images/5ac796df2c7d3a0e9367159f/file-XCXcDI99rO.png" height="200">
 4. Trello เป็นระบบ real time
 สมาชิกสามารถทำงานได้โดยไม่ต้องคำนึงถึงผลกระทบเกี่ยวกับการอัพเดทงานแต่ละครั้งเนื่องจากทุกครั้งที่มีการอัพเดท จะอัพเดทกับผู้อื่นทันทีโดยไม่มี Delay
 5. ดูภาพรวมของงานได้ง่าย
