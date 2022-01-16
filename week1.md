@@ -62,6 +62,9 @@ UI ของ Slack ไม่ได้สวยงามหรือมีลู�
 เนื่องจาก Slack สามารถเพิ่ม adds-on รวมถึงสามารถทำงานร่วมกับ Development tools และ Business tools ได้หลากหลาย จึงทำให้ Slack มีความยืดหยุ่นในการใช้ในระดับหนึ่งเลยทีเดียว
 > ### รูปประกอบ
 <img src="https://www.zohowebstatic.com/sites/default/files/show/slack-images/header.png" width="60%">
+<img src="https://a.slack-edge.com/c5da2d2/marketing/img/downloads/refreshed/slack-client-windows-desktop.png" width="60%">
+<img src="https://www.productboard.com/wp-content/uploads/2019/10/cropped-mind-the-product-slack.png" width="60%">
+
 ***
 
 # Tool 4
