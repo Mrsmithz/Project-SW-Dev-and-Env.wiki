@@ -51,6 +51,10 @@ Task สามารถ Upload รูปได้จากหลายที่�
 # Slack
 <img src="https://logos-world.net/wp-content/uploads/2020/10/Slack-Logo-700x394.png" height="200">
 
+### ชื่อ Tool : Slack
+> ### ความละเอียดของการใช้งาน
+
+> ### ความง่ายในการใช้งาน
 # Tool 4
 # Tool ที่กลุ่มเราเลือกใช้
 
