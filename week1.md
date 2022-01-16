@@ -67,10 +67,10 @@ UI ของ Slack ไม่ได้สวยงามหรือมีลู�
 
 ***
 
-# Git Project
+# Github Project Management
 <img src="https://pngimg.com/uploads/github/github_PNG15.png" height="200">
 
-### ชื่อ Tool : Git Project
+### ชื่อ Tool : Github Project Management
 > ### ความละเอียดของการใช้งาน
 Github Project เป็นเครื่องมืออเนกประสงค์ที่มีคุณสมบัติเหมาะสมสำหรับการจัดการโครงการแบบ Agile
 โดยจะมี Project Board ที่สามารถดูภาพรวมของโปรเจ็กต์และสามารถแบ่งโปรเจ็กต์ออกเป็นคอลัมน์ได้โดยแต่ละคอลัมน์สามารถแสดงประเภทของปัญหาหรือระยะโครงการได้
