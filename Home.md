@@ -9,4 +9,4 @@
 
 # Assignments
 * [Week 1 - Project Management tools](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-1---Project-Management-tools)
-* [Week 2 - Project Management](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-2---Project-Management)
+* [Week 2 - Flow](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-2---Flow)
