@@ -13,8 +13,19 @@
 
 # UI Flow
 # Acceptance Test
-| Case No  | Case name | Case description | input | Expected result |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-|   |   |  | | |
+| Case No  | Case name | Case description | input: title| input : Description | input : Tags | input : Files | input : Permission(public, private, only me) | Expected result |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | Create Post Success | Create Post Success | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แสดงผลว่า สร้างโพสต์สำเร็จ|
+| 2 | Create Post Fail | Duplicate title  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าชื่อโพสต์ซ้ำ |
+| 3 | Create Post Fail | ไม่กรอกชื่อโพสต์ |  |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์ |
+| 4 | Create Post Fail | ไม่มีไฟล์อัพโหลด  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>|  | <p align="center">public</p> | แจ้งเตือนว่าไม่อัพโหลดไฟล์ |
+| 5 | Create Post Fail | ไม่กรอก Permission  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | | แจ้งเตือนว่าไม่กรอก Permission |
+| 6 | Create Post Fail | ไม่กรอกชื่อโพสต์และไม่อัพโหลดไฟล์  | |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> |  | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์และไม่อัพโหลดไฟล์ |
+| 7 | Create Post Fail | ไม่กรอกชื่อโพสต์และไม่กรอก Permission  | |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | | แจ้งเตือนว่าไม่กรอกชื่อโพสต์และ Permission |
+| 8 | Create Post Fail | ไม่กรอกอัพโหลดไฟล์และไม่กรอก Permission | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> | | | แจ้งเตือนว่าไม่อัพโหลดไฟล์และไม่กรอก Permission |
+| 9 | Create Post Fail | ไม่กรอกชื่อโพสต์, ไม่กรอก Permissionและไม่อัพโหลดไฟล์  | | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>|  | | แจ้งเตือนว่าไม่กรอกชื่อโพสต์, Permissionและไม่อัพโหลดไฟล์ |
+| 10 | Create Post Fail | กรอกชื่อโพสต์ยาวเกิน 30 ตัวอักษร  | <p align="center">SOPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP</p> | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์, Permissionและไม่อัพโหลดไฟล์ |
+| 11 | Create Post Fail | แจ้งเตือนว่ากรอกชื่อโพสต์เกิน 30 ตัวอักษร  | <p align="center">SOP Lecture</p> | ThisisOverFlowDescription11111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>11111111111111111111111111 | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ากรอกคำอธิบายเกิน 50 ตัวอักษร |
+| 12 | Create Post Fail | ใส่แท็กเกิน 10 ตัว  | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | SOP1,SOP2, SOP3,SOP4, SOP5,SOP6, SOP7,SOP8, SOP9,SOP10, SOP11 | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ามีแท็กมากกว่า 10 ตัว |
 # Technical
 # Database
