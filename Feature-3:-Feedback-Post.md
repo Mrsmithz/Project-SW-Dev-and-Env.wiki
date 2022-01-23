@@ -39,13 +39,13 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 # Technical
 * Frontend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow.png?raw=true" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow3.png?raw=true" width="50%">
 <br>
 <br>
 
 * Backend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow.png?raw=true" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow3.png?raw=true" width="50%">
 <br>
 <br>
 
