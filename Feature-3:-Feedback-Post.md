@@ -18,6 +18,9 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 4. ถ้าหากต้องการจะแก้ไข Feedback ก็สามารถทำได้เรื่อยๆ ไม่มีจำกัด
 
 # UI Flow
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature3.png?raw=true" width="100%">
+<br>
 # Acceptance Test
 | Case No  | Case name | Case description | Input | Expected result |
 | :---: | ------------- | ------------- | :---:  | ------------- |
