@@ -10,8 +10,6 @@
 3. User กด Download แล้วจะมีให้เลือกว่าจะโหลดแบบไฟล์ต้นฉบับ หรือไฟล์ที่ผ่านการ OCR มาแล้ว
 4. เว็บจะทำการ Redirect ไปยังหน้าไฟล์ PDF
 
-<br>
-
 # UI Flow
 # Acceptance Test
 # Technical
