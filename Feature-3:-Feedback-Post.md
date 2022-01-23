@@ -4,5 +4,8 @@
 
 # UI Flow
 # Acceptance Test
+| Case No  | Case name | Case description | input | Expected result |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|   |   |  | | |
 # Technical
 # Database
