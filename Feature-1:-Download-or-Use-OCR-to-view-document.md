@@ -27,3 +27,7 @@
 * Frontend
 * Backend
 # Database
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/db_flow.png?raw=true" width="100%">
+<br>
+<br>
