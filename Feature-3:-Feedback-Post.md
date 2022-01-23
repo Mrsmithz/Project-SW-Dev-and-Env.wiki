@@ -38,7 +38,17 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 | 10  | ลบคอมเมนต์ไม่สำเร็จ  | กดลบคอมเมนต์ของตนเองแต่ยังไม่ได้ Login  |  | ขึ้นแจ้งเตือนว่าให้ Login ก่อน |
 # Technical
 * Frontend
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow.png?raw=true" width="50%">
+<br>
+<br>
+
 * Backend
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow.png?raw=true" width="50%">
+<br>
+<br>
+
 # Database
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/db_flow.png?raw=true" width="50%">
