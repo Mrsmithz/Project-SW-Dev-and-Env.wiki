@@ -1,0 +1,6 @@
+&emsp; Feature สำหรับการให้ Feedback ไปยัง Post โดยผู้ใช้คนอื่นเช่น การ comment ใน Post นั้นๆหรือการให้ Rating post ของ Post นั้น
+# User Flow
+# UI Flow
+# Acceptance Test
+# Technical
+# Database
