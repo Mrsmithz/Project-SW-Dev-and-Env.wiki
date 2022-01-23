@@ -11,6 +11,9 @@
 4. เว็บจะทำการ Redirect ไปยังหน้าไฟล์ PDF
 
 # UI Flow
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature.png?raw=true" width="100%">'
+<br>
 # Acceptance Test
 | Case No.  | Case name | Case description | Input | Expected result |
 | :----: | ---- | ---- | :----: | ---- |
