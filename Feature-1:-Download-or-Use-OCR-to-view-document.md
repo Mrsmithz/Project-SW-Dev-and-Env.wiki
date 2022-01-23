@@ -12,7 +12,7 @@
 
 # UI Flow
 # Acceptance Test
-| Case No  | Case name | Case description | Input | Expected result |
+| Case No.  | Case name | Case description | Input | Expected result |
 | :----: | ---- | ---- | :----: | ---- |
 | 1 |  ค้นหาและเลือก Post ต้องการดูสำเร็จผ่านช่องค้นหาสำเร็จ | พบเจอ Post ที่ค้นหาผ่านช่องค้นหา | Post_1 | พบ Post ที่ค้นหาและสารถกดดู File ในรูปแบบธรรมดาหรือ OCR ของ Post นั้นได้หลังจากนั้นไปยังหน้า Preview Page แสดงผลตามรูปแบบที่ผู้ใช้เลือกอ่าน |
 | 2 | ค้นหาและเลือก Post ต้องการดูสำเร็จผ่านช่องค้นหาไม่สำเร็จ | ไม่พบเจอ Post ที่ต้องการผ่านการค้นหาทางช่องค้นหา | Post_2 | ไม่พบ Post ที่ค้นหาจึงไม่สามารถกดเข้าไปอ่าน File ได้ |
