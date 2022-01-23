@@ -35,8 +35,8 @@
 <br/>
 
 > ### รูปประกอบ
-<img src="https://i.imgur.com/VCsGa41.jpg" width="80%">
-<img src="https://i.imgur.com/aK95YI7.jpg" width="80%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/trello/Trello%20Workspace.jpg" width="80%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/trello/Trello%20Card%20Edit.jpg" width="80%">
 
 ***
 
