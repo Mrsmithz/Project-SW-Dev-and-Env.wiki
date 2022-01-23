@@ -24,4 +24,6 @@
 | 3 | Download document ไม่สำเร็จ | Post ที่สร้างเป็นแบบ Private แต่ผู้ใช้ไม่มี Permission จากเจ้าของ Post | - | ไม่สามารถ Download File ได้ |
 | 4 | Download document ไม่สำเร็จ | Post ที่สร้างเป็นแบบ Only me ของผู้ใช้อื่น | - | ไม่สามารถ Download File ได้ |
 # Technical
+* Frontend
+* Backend
 # Database
