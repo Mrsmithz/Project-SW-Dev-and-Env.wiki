@@ -12,7 +12,7 @@
 
 # UI Flow
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature1.png?raw=true" width="100%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature1.png?raw=true" width="50%">
 <br>
 <br>
 
