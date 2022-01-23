@@ -35,13 +35,13 @@
 # Technical
 * Frontend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow2.png?raw=true" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow2.png?raw=true" width="70%">
 <br>
 <br>
 
 * Backend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow2.png?raw=true" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow2.png?raw=true" width="70%">
 <br>
 <br>
 
