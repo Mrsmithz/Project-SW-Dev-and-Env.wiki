@@ -19,7 +19,7 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 
 # UI Flow
 # Acceptance Test
-| Case No  | Case name | Case description | input | Expected result |
+| Case No  | Case name | Case description | Input | Expected result |
 | :---: | ------------- | ------------- | :---:  | ------------- |
 | 1  | ให้คะแนนสำเร็จ  | กดให้คะแนน 5 ดาว  | 5 ดาว | แสดงผลว่าได้กดให้คะแนน 5 ดาวไปแล้ว |
 | 2  | ให้คะแนนสำเร็จ  | กดให้คะแนน 2 ดาว  | 2 ดาว | แสดงผลว่าได้กดให้คะแนน 2 ดาวไปแล้ว |
