@@ -14,10 +14,9 @@
 # Acceptance Test
 | Case No.  | Case name | Case description | Input | Expected result |
 | :----: | ---- | ---- | :----: | ---- |
-| 1 |  ค้นหาและเลือก Post ต้องการดูสำเร็จผ่านช่องค้นหาสำเร็จ | พบเจอ Post ที่ค้นหาผ่านช่องค้นหา | Post_1 | พบ Post ที่ค้นหาและสารถกดดู File ในรูปแบบธรรมดาหรือ OCR ของ Post นั้นได้หลังจากนั้นไปยังหน้า Preview Page แสดงผลตามรูปแบบที่ผู้ใช้เลือกอ่าน |
-| 2 | ค้นหาและเลือก Post ต้องการดูสำเร็จผ่านช่องค้นหาไม่สำเร็จ | ไม่พบเจอ Post ที่ต้องการผ่านการค้นหาทางช่องค้นหา | Post_2 | ไม่พบ Post ที่ค้นหาจึงไม่สามารถกดเข้าไปอ่าน File ได้ |
-| 3 | Public Post | Post ที่สร้างเป็นเป็น Public โดยเจ้าของ Post | - | ทุกคนสามารถกดอ่าน File ต่างๆในรูปแบบธรรมดาหรือ OCR ได้|
-| 4 | Private Post | Post ที่สร้างเป็นแบบ Private จำกัดแค่บางผู้ใช้ที่สามารถกดอ่านได้ | - | สามารถกดอ่าน File รูปแบบธรรมดาหรือ OCR ได้เฉพาะผู้ใช้ที่มี Permission จากเจ้าของ Post |
-| 5 | Only me Post | Post ที่สามารถอ่านได้เฉพาะแค่เจ้าของ Post | - | เจ้าของโพสต์สามารถอ่าน File รูปแบบธรรมดาหรือ OCR ได้เพียงผู้เดียว |
+| 1 | Download document สำเร็จ | Post ที่สร้างเป็นแบบ Public โดยเจ้าของ Post | - | ขึ้น File ให้สามารถ Download ได้|
+| 2 | Download document สำเร็จ | Post ที่สร้างเป็นแบบ Private แต่ผู้ใช้มี Permission จากเจ้าของ Post | - | ขึ้น File ให้สามารถ Download ได้ |
+| 3 | Download document ไม่สำเร็จ | Post ที่สร้างเป็นแบบ Private แต่ผู้ใช้ไม่มี Permission จากเจ้าของ Post | - | ไม่สามารถ Download File ได้ |
+| 4 | Download document ไม่สำเร็จ | Post ที่สร้างเป็นแบบ Only me ของผู้ใช้อื่น | - | ไม่สามารถ Download File ได้ |
 # Technical
 # Database
