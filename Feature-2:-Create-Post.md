@@ -34,7 +34,17 @@
 | <p align="center">12</p> | Create Post Fail | ใส่แท็กเกิน 10 ตัว  | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | SOP1,SOP2, SOP3,SOP4, SOP5,SOP6, SOP7,SOP8, SOP9,SOP10, SOP11 | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ามีแท็กมากกว่า 10 ตัว |
 # Technical
 * Frontend
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow.png?raw=true" width="50%">
+<br>
+<br>
+
 * Backend
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow.png?raw=true" width="50%">
+<br>
+<br>
+
 # Database
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/db_flow.png?raw=true" width="50%">
