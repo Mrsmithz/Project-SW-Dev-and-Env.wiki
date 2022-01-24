@@ -18,7 +18,7 @@
 <br>
 
 # Acceptance Test
-| Case No  | Case name | Case description | input: title ( lenght <= 20 ) | input : Description ( lenght <= 30 ) | input : Tags (array lenght <= 10) | input : Files | input : Permission(public, private, only me) | Expected result |
+| Case No  | Case name | Case description | input: title ( string length <= 20 ) | input : Description ( string length <= 30 ) | input : Tags (array length <= 10) | input : Files | input : Permission(public, private, only me) | Expected result |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | <p align="center">1</p> | Create Post Success | Create Post Success | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แสดงผลว่า สร้างโพสต์สำเร็จ|
 | <p align="center">2</p> | Create Post Fail | Duplicate title  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าชื่อโพสต์ซ้ำ |
