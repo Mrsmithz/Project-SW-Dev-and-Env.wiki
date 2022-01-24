@@ -12,7 +12,19 @@
 
 # UI Flow
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature1.png?raw=true" width="100%">
+
+### Homepage
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Home.png?raw=true" width="90%">
+
+### Post Detail Page
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/PostDetail.png?raw=true" width="90%">
+
+### Preview Page
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/PdfDetail.png?raw=true" width="90%">
+
 <br>
 <br>
 
