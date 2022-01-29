@@ -19,7 +19,13 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 
 # UI Flow
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Feature3.png?raw=true" width="100%">
+
+### Home Page
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Home.png?raw=true" width="90%">
+
+### Post Detail Page
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/HomeWithDetail.png?raw=true" width="90%">
 <br>
 <br>
 
