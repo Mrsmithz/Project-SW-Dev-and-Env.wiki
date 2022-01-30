@@ -2,7 +2,7 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 
 # User Flow
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_3.jpg?raw=true" width="100%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_5.png?raw=true" width="100%">
 <br>
 <br>
 
