@@ -1,6 +1,6 @@
 # Github Working Process
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/working_process.jpg?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/working_process.png?raw=true" width="90%">
 
 
 1. สมาชิกในกลุ่มทำการ clone หรือ pull จาก Remote Repository มายัง Local Repository 
@@ -15,7 +15,7 @@
 
 # Branch Strategy
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/strategy.jpg?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/strategy.png?raw=true" width="90%">
 
 
 1. main : branch หลัก
