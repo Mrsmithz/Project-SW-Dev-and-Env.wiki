@@ -19,7 +19,7 @@
 2. dev: branch สำหรับทำการ develop และ test
 3. feature: branch สำหรับแต่ละ feature
 
-* การตั้งชื่อ Branch 
+## การตั้งชื่อ Branch 
 > นำชื่อที่ feature มาตั้งเป็นชื่อ เช่น "createpost"
 
 # ข้อกำหนดการเปิด Pull request
