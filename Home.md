@@ -10,3 +10,4 @@
 # Assignments
 * [Week 1 - Project Management tools](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-1---Project-Management-tools)
 * [Week 2 - Flow](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-2---Flow)
+* [Week 3 - Commit Message & Branch Strategy & GitHub Working Process](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-3---Commit-Message)
