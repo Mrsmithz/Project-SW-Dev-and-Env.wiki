@@ -1,6 +1,11 @@
 Feature นี้มีไว้เพื่อให้ User สามารถรับการแจ้งเตือน Notification จาก User คนอื่นเมื่อ User นั้นทำอะไรบ้างอย่างเช่น โพสต์ Document ใหม่ โดยจะมีการแสดงยอด Follow ในหน้า Profile ของ User นั้นด้วย
 
 # User Flow
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_4.png?raw=true" width="100%">
+<br>
+<br>
+
 1. User ที่ทำการ Login แล้วทำการเข้าไปที่หน้า Home
 2. User ทำการค้นหาและเลือก Post ที่ต้องการจะเข้าไปโหลดไฟล์ แล้วคลิกเข้าไปใน Post
 3. User ทำการคลิกไปที่ปุ่ม See User Profile
