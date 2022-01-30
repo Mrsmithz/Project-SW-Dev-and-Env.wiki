@@ -12,3 +12,7 @@
 # Branch Strategy
 
 <img src="https://cdn.discordapp.com/attachments/809118258057576470/937343587375534121/unknown.png?raw=true" width="90%">
+
+1. main : branch หลัก
+2. dev: branch สำหรับทำการ develop และ test
+3. feature: branch สำหรับแต่ละ feature
