@@ -31,13 +31,26 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 2 | กดเข้า Post ที่เคยดูไว้ไม่สำเร็จ | กดเข้าดู Post ที่เคยดูไว้ในหน้า Home แต่ Post นั้นถูกลบโดยเจ้าของ | - | แสดงผลหน้าแจ้งเตือนว่าไม่มี Post นี้อยู่
 3 | กดเข้า Post ที่เคยดูไว้ไม่สำเร็จ | กดเข้าดู Post ที่เคยดูไว้ในหน้า Home แต่ Post นั้นถูกเจ้าของตั้งค่าความเป็นส่วนตัวเป็น Only me | - | แสดงผลหน้าแจ้งเตือน Post นี้ไม่สามารถเข้าชมได้
 # Technical
-* Frontend
-<br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow3.png?raw=true" width="80%">
+## Frontend
+* Design UI
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/5/design.png?raw=true" width="90%">
+
+* Develop
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/5/develop.png?raw=true" width="90%">
+
+* Test
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/5/test.png?raw=true" width="90%">
+
+* Deploy
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/5/deploy.png?raw=true" width="90%">
 <br>
 <br>
 
-* Backend
+## Backend
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow3.png?raw=true" width="80%">
 <br>
