@@ -54,6 +54,7 @@
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/1/deploy.png?raw=true" width="90%">
 
 <br>
+<br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow.png?raw=true" width="80%">
 <br>
 <br>
