@@ -42,13 +42,17 @@
 | <p align="center">11</p> | Create Post Fail | แจ้งเตือนว่ากรอกชื่อโพสต์เกิน 30 ตัวอักษร  | <p align="center">SOP Lecture</p> | ThisisOverFlowDescription11111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>11111111111111111111111111 | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ากรอกคำอธิบายเกิน 50 ตัวอักษร |
 | <p align="center">12</p> | Create Post Fail | ใส่แท็กเกิน 10 ตัว  | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | SOP1,SOP2, SOP3,SOP4, SOP5,SOP6, SOP7,SOP8, SOP9,SOP10, SOP11 | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ามีแท็กมากกว่า 10 ตัว |
 # Technical
-* Frontend
+## Frontend
+* Design UI
+* Develop
+* Test
+* Deploy
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow2.png?raw=true" width="80%">
 <br>
 <br>
 
-* Backend
+## Backend
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/backend_flow2.png?raw=true" width="80%">
 <br>
