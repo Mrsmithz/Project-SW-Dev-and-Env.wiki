@@ -7,3 +7,14 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 4. User ทำการกดปุ่ม Follow User เพื่อทำการรับการแจ้งเตือนเมื่อ User นั้นโพสต์ Document ใหม่ หรือกดปุ่ม Unfollow เพื่อทำการเลิกติดตาม
 
 # UI Flow
+<br>
+
+### Home Page
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Home.png?raw=true" width="90%">
+
+### Post Detail Page
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/HomeWithDetail.png?raw=true" width="90%">
+
+### User Profile
+<img src="https://cdn.discordapp.com/attachments/809118258057576470/937310926854553640/unknown.png?raw=true" width="90%">
