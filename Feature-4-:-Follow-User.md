@@ -52,7 +52,7 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 
 ## Backend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/backend/2.png?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/backend/4.png?raw=true" width="90%">
 <br>
 <br>
 
