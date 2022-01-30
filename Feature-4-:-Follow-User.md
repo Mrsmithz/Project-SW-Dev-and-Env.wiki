@@ -22,7 +22,7 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/HomeWithDetail.png?raw=true" width="90%">
 
 ### User Profile
-<img src="https://cdn.discordapp.com/attachments/809118258057576470/937310926854553640/unknown.png?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/userprofile.png?raw=true" width="90%">
 
 # Acceptance Test
 | Case No  | Case name | Case description | Input | Expected result |
