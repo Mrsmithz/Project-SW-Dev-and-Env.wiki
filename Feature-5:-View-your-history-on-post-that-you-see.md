@@ -58,6 +58,6 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 
 # Database
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/db_flow.png?raw=true" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/db/db.png" width="50%">
 <br>
 <br>
