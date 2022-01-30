@@ -10,6 +10,9 @@
 5. เปิด pull request เพื่อ merge branch feature ที่แตกมากลับเข้า branch dev
 6. ทำการรีวิว 1 คนขึ้นไปแล้วจึง merge
 
+<br>
+<br>
+
 # Branch Strategy
 
 <img src="https://cdn.discordapp.com/attachments/809118258057576470/937343587375534121/unknown.png?raw=true" width="90%">
@@ -21,5 +24,8 @@
 
 ## การตั้งชื่อ Branch 
 > นำชื่อที่ feature มาตั้งเป็นชื่อ เช่น "createpost"
+
+<br>
+<br>
 
 # ข้อกำหนดการเปิด Pull request
