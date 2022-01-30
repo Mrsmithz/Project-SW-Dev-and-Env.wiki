@@ -1,3 +1,3 @@
 * Commit Message
-* Branch Strategy
-* GitHub Working Process
+* Branch Strategy & GitHub Working Process
+* Flow update
