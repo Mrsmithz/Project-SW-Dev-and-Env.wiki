@@ -31,11 +31,18 @@
 # ข้อกำหนดการเปิด Pull request
 
 :heavy_check_mark: feature > dev / dev > main
+<br>
 :heavy_check_mark: reviewer 1 คน
+<br>
 :heavy_check_mark: ระบุหัวข้อ title ให้เข้าใจง่าย
+<br>
 :heavy_check_mark: รับผิดชอบ feature ละคน หรือถ้าต้องการเปลี่ยนผู้รับผิดชอบต้องปรึกษาเพื่อนร่วมทีมด้วย
+<br>
 :heavy_check_mark: ผู้ที่จะเปิด pull request ของ branch ไหน ต้องเป็นผู้รับผิดชอบเกี่ยวกับ branch ด้วย
-
+<br>
 :x: ห้าม feature > main
+<br>
 :x: ห้ามปิด pull request โดยไม่บอกให้ผู้อื่นทราบ
+<br>
 :x: ห้าม merge ถ้า reviewer ยังไม่ได้ review 
+<br>
