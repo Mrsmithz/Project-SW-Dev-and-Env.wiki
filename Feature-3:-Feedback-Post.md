@@ -70,6 +70,6 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 
 # Database
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/db/db.png" width="50%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/db/db.png" width="80%">
 <br>
 <br>
