@@ -44,11 +44,20 @@
 # Technical
 ## Frontend
 * Design UI
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/2/design.png?raw=true" width="90%">
+
 * Develop
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/2/develop.png?raw=true" width="90%">
+
 * Test
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/2/test.png?raw=true" width="90%">
+
 * Deploy
-<br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow2.png?raw=true" width="80%">
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/2/deploy.png?raw=true" width="90%">
 <br>
 <br>
 
