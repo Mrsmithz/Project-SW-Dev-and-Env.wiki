@@ -14,12 +14,13 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 # UI Flow
 <br>
 
-### Home Page
+### Homepage
+
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Home.png?raw=true" width="90%">
 
 ### Post Detail Page
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/HomeWithDetail.png?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/PostDetail.png?raw=true" width="90%">
 <br>
 <br>
 
