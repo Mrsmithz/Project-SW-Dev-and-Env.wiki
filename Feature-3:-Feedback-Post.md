@@ -43,9 +43,22 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 | 9  | ลบคอมเมนต์ไม่สำเร็จ  | พยายามกดลบคอมเมนต์ของคนอื่น  |  | ไม่มีอะไรเกิดขึ้น |
 | 10  | ลบคอมเมนต์ไม่สำเร็จ  | กดลบคอมเมนต์ของตนเองแต่ยังไม่ได้ Login  |  | ขึ้นแจ้งเตือนว่าให้ Login ก่อน |
 # Technical
-* Frontend
-<br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/frontend_flow3.png?raw=true" width="80%">
+## Frontend
+* Design UI
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/design.png?raw=true" width="90%">
+
+* Develop
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/develop.png?raw=true" width="90%">
+
+* Test
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/test.png?raw=true" width="90%">
+
+* Deploy
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/deploy.png?raw=true" width="90%">
 <br>
 <br>
 
