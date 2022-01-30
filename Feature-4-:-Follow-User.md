@@ -57,3 +57,7 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 <br>
 
 # Database
+<br>
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/db/db.png" width="50%">
+<br>
+<br>
