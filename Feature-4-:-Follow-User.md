@@ -31,7 +31,24 @@ Feature นี้มีไว้เพื่อให้ User สามารถ
 | 2  | ยกเลิกการติดตาม  | กดปุ่ม Unfollow -  | กดปุ่ม | ปุ่มเปลี่ยนสัญลักษณ์เป็นติดตามและมีแจ้งเตือนขึ้นมาว่ายกเลิกติดตามใคร |
 
 # Technical
-* Frontend
+## Frontend
+* Design UI
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/4/design.png?raw=true" width="90%">
+
+* Develop
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/4/develop.png?raw=true" width="90%">
+
+* Test
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/4/test.png?raw=true" width="90%">
+
+* Deploy
+
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/4/deploy.png?raw=true" width="90%">
+<br>
+<br>
 
 * Backend
 
