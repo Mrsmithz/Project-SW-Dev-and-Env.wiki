@@ -50,7 +50,7 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 
 * Develop
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/develop.png?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/frontend/3/deveop.png?raw=true" width="90%">
 
 * Test
 
