@@ -64,7 +64,7 @@ Feature สำหรับ User เพื่อทำการให้ Feedback
 
 ## Backend
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/backend/3.png?raw=true" width="80%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/backend/3.png?raw=true" width="100%">
 <br>
 <br>
 
