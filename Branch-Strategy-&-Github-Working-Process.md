@@ -21,6 +21,7 @@
 1. main : branch หลัก
 2. dev: branch สำหรับทำการ develop และ test
 3. feature: branch สำหรับแต่ละ feature
+4. component: branch สำหรับสร้าง component
 
 ## การตั้งชื่อ Branch 
 > นำชื่อที่ feature มาตั้งเป็นชื่อ เช่น "createpost"
