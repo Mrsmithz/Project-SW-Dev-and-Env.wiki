@@ -8,7 +8,7 @@
 3. ทำการแตก branch feature ตามที่ได้รับมอบหมาย
 4. ทำการ push branch ที่แตกเข้า Remote Repository
 5. เปิด pull request เพื่อ merge branch feature ที่แตกมากลับเข้า branch dev
-6. ทำการรีวิว 1 คนขึ้นไปแล้วจึง merge
+6. ทำการรีวิว 2 คนขึ้นไปแล้วจึง merge
 
 <br>
 <br>
