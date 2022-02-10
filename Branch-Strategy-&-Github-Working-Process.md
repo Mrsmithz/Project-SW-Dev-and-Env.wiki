@@ -15,7 +15,7 @@
 
 # Branch Strategy
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/strategy.png?raw=true" width="90%">
+<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/strategy2.png?raw=true" width="90%">
 
 
 1. main : branch หลัก
