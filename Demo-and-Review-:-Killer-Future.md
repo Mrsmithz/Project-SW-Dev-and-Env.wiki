@@ -6,11 +6,28 @@
 ## 2. Create Post Page (Upload File)
 &emsp; หลังจากทำการเข้ามาในหน้าสร้างโพสต์ ระบบจะให้ User ใส่ไฟล์ PDF เพื่อที่จะนำไปใช้ต่อ
 
+<img src="https://i.imgur.com/beflUtY.png" width="70%">
+
 ## 3. Create Post Page (Upload File)
+
 &emsp; เมื่อเลือกไฟล์แล้วจะมีปุ่มให้กดไปยังหน้าต่อไปได้ โดยจะมีการ Validate ไฟล์ที่ใส่เข้ามาด้วย
 
+<img src="https://i.imgur.com/tj2YpWc.png" width="70%">
+<img src="https://i.imgur.com/wtYUpfC.png" width="70%">
+
 ## 4. Create Post Page (Form)
+
 &emsp; เมื่อเข้ามาที่หน้าฟอร์มแล้ว User จะต้องกรอกข้อมูลเกี่ยวกับโพสต์ที่จะสร้าง ก่อนจะทำการกดไปหน้าต่อไป จะมีการ Validate ข้อมูลต่างๆด้วย
+
+<img src="https://i.imgur.com/NTro9GH.png" width="70%">
+<img src="https://i.imgur.com/NRS7Bvj.png" width="70%">
+<img src="https://i.imgur.com/hq5xFcL.png" width="70%">
+<img src="https://i.imgur.com/HZIKnF5.png" width="70%">
+<img src="https://i.imgur.com/SgT2siT.png" width="70%">
+<img src="https://i.imgur.com/JximZqY.png" width="70%">
+<img src="https://i.imgur.com/XAWltQD.png" width="70%">
+<img src="https://i.imgur.com/vmZXzTU.png" width="70%">
+
 
 ## 5. Create Post Page (Preview)
 &emsp; หลังจากที่ได้กรอกฟอร์มมาแล้ว หน้านี้จะทำการดึงข้อมูลมา Preview แบบคร่าวๆให้ดูว่าจะมีข้อมูลแบบไหนบ้างใน Post
