@@ -25,12 +25,14 @@
 <img src="https://i.imgur.com/HZIKnF5.png" width="70%">
 <img src="https://i.imgur.com/SgT2siT.png" width="70%">
 <img src="https://i.imgur.com/JximZqY.png" width="70%">
-<img src="https://i.imgur.com/XAWltQD.png" width="70%">
+<img src="https://i.imgur.com/UETxIPj.png" width="70%">
 <img src="https://i.imgur.com/vmZXzTU.png" width="70%">
 
 
 ## 5. Create Post Page (Preview)
 &emsp; หลังจากที่ได้กรอกฟอร์มมาแล้ว หน้านี้จะทำการดึงข้อมูลมา Preview แบบคร่าวๆให้ดูว่าจะมีข้อมูลแบบไหนบ้างใน Post
+
+<img src="https://i.imgur.com/KyKasP9.png" width="70%">
 
 ## Review
 1. ทุกหน้าเป็นการออกแบบในแบบ Dark Mode และยังบางหน้ายังไม่มี Responsive ซึ่งยังไม่สมบูรณ์
