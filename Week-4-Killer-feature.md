@@ -7,4 +7,5 @@
 ## Demo and Review
 [Demo and review](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Demo-and-Review-:-Killer-Future)
 ## Coding with Team
-[Coding with Team](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-3-Commit-Message-&-Branch-Strategy-&-GitHub-Working-Process)
+[Commit Rule](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Commit-Rule)
+[Branch Strategy & Github Working Process](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Branch-Strategy-&-Github-Working-Process)
