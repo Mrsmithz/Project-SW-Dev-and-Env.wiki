@@ -28,20 +28,16 @@
 <br>
 
 # Acceptance Test
-| Case No  | Case name | Case description | input: title ( string length <= 20 ) | input : Description ( string length <= 30 ) | input : Tags (array length <= 10) | input : Files | input : Permission(public, private, only me) | Expected result |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| <p align="center">1</p> | Create Post Success | Create Post Success | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แสดงผลว่า สร้างโพสต์สำเร็จ|
-| <p align="center">2</p> | Create Post Fail | Duplicate title  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าชื่อโพสต์ซ้ำ |
-| <p align="center">3</p> | Create Post Fail | ไม่กรอกชื่อโพสต์ |  |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์ |
-| <p align="center">4</p> | Create Post Fail | ไม่มีไฟล์อัพโหลด  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>|  | <p align="center">public</p> | แจ้งเตือนว่าไม่อัพโหลดไฟล์ |
-| <p align="center">5</p> | Create Post Fail | ไม่กรอก Permission  | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | | แจ้งเตือนว่าไม่กรอก Permission |
-| <p align="center">6</p> | Create Post Fail | ไม่กรอกชื่อโพสต์และไม่อัพโหลดไฟล์  | |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> |  | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์และไม่อัพโหลดไฟล์ |
-| <p align="center">7</p> | Create Post Fail | ไม่กรอกชื่อโพสต์และไม่กรอก Permission  | |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | | แจ้งเตือนว่าไม่กรอกชื่อโพสต์และ Permission |
-| <p align="center">8</p> | Create Post Fail | ไม่กรอกอัพโหลดไฟล์และไม่กรอก Permission | <p align="center">SOP Lecture</p> |  <p align="center">Lecture for SOP</p> | <p align="center">SOP</p> | | | แจ้งเตือนว่าไม่อัพโหลดไฟล์และไม่กรอก Permission |
-| <p align="center">9</p> | Create Post Fail | ไม่กรอกชื่อโพสต์, ไม่กรอก Permissionและไม่อัพโหลดไฟล์  | | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>|  | | แจ้งเตือนว่าไม่กรอกชื่อโพสต์, Permissionและไม่อัพโหลดไฟล์ |
-| <p align="center">10</p> | Create Post Fail | กรอกชื่อโพสต์ยาวเกิน 30 ตัวอักษร  | <p align="center">SOPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP</p> | <p align="center">Lecture for SOP</p> | <p align="center">SOP</p>| sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่าไม่กรอกชื่อโพสต์, Permissionและไม่อัพโหลดไฟล์ |
-| <p align="center">11</p> | Create Post Fail | แจ้งเตือนว่ากรอกชื่อโพสต์เกิน 30 ตัวอักษร  | <p align="center">SOP Lecture</p> | ThisisOverFlowDescription11111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>1111111111111111111111111111111111111111<br>11111111111111111111111111 | <p align="center">SOP</p> | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ากรอกคำอธิบายเกิน 50 ตัวอักษร |
-| <p align="center">12</p> | Create Post Fail | ใส่แท็กเกิน 10 ตัว  | <p align="center">SOP Lecture</p> | <p align="center">Lecture for SOP</p> | SOP1,SOP2, SOP3,SOP4, SOP5,SOP6, SOP7,SOP8, SOP9,SOP10, SOP11 | sop_midterm.pdf, sop_final.pdf | <p align="center">public</p> | แจ้งเตือนว่ามีแท็กมากกว่า 10 ตัว |
+| Case No  | Case name | Case description | input: title | input: previewImage | input : Files | Expected result |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| <p align="center">1</p> | Upload File Success | ทำการอัพโหลดไฟล์ PDF ขึ้นไป 1 ไฟล์ | - | - | tools_midterm.pdf | มีปุ่ม Next ขึ้นมาเพื่อที่จะกดไปหน้าต่อไป |
+| <p align="center">2</p> | Upload File Fail | ทำการอัพโหลดไฟล์ PDF ขึ้นไปมากกว่า 1 ไฟล์ | - | - | tools_midterm.pdf, tools_midterm2.pdf | ขึ้นแจ้งเตือนว่าใส่ไฟล์มากเกินไป |
+| <p align="center">3</p> | Upload File Fail | ทำการอัพโหลดไฟล์ชนิดอื่นที่ไม่ใช่ PDF | - | - | tools.png | ขึ้นแจ้งเตือนว่าใส่ไฟล์ผิดประเภท |
+| <p align="center">4</p> | Fill Create Post Form Success | กรอกข้อมูล Title ที่มีขนาดไม่น้อยกว่า 3 ตัวอักษร และไม่เกิน 40 ตัวอักษร | Midterm Tools | - | tools_midterm.pdf | สามารถกดปุ่ม Next ได้ |
+| <p align="center">5</p> | Fill Create Post Form Fail | กรอกข้อมูล Title น้อยกว่า 3 ตัวอักษร | Mi | - | tools_midterm.pdf | เมื่อกดปุ่ม Next จะขึ้นแจ้งเตือนว่า ให้ใส่ Title ไม่น้อยกว่า 3 ตัวอักษร |
+| <p align="center">6</p> | Fill Create Post Form Fail | กรอกข้อมูล Title เกิน 40 ตัวอักษร | Miiiiiii... (มากกว่า 40 ตัวอักษร) | - | tools_midterm.pdf | เมื่อกดปุ่ม Next จะขึ้นแจ้งเตือนว่า ให้ใส่ Title ไม่เกิน 40 ตัวอักษร |
+| <p align="center">7</p> | Upload Preview Image Success | ใส่ไฟล์ที่เป็น .png / .jpg ลงไป | - | preview.jpg | tools_midterm.pdf | มีรูปแสดงขึ้นมาให้เราเห็น |
+| <p align="center">8</p> | Upload Preview Image Fail | ใส่ไฟล์ที่ไม่ใช่ .png / .jpg ลงไป | - | preview.js | tools_midterm.pdf | ไม่มีอะไรเกิดขึ้นกับรูป |
 # Technical
 ## Frontend
 * Design UI
