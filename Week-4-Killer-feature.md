@@ -3,7 +3,7 @@
 ## List of tasks
 [Trello](https://trello.com/invite/dockie1/c845aeab0ad9f3c0e0b9cb769dfa2c55)
 ## Deployment on target server
-[Deploy]() (Ongoing) :cold_sweat:
+[Deploy](http://188.166.185.128/)
 ## Demo and Review
 [Demo and review](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Demo-and-Review-:-Killer-Future)
 ## Coding with Team
