@@ -1,6 +1,6 @@
 &emsp; Feature สำหรับการสร้างโพสต์ใหม่สำหรับการเก็บ Document โดยในโพสต์จะต้องใส่รายละเอียดของโพสต์ด้วย เช่น ชื่อโพสต์, ความอธิบาย, Tag, ไฟล์, ความเป็นส่วนตัวของโพสต์ (ถ้าหากตั้งเป็น Private จะสามารถใส่ผู้ที่สามารถดาวน์โหลดได้ด้วย)
 # User Flow
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_2.jpg?raw=true" width="100%">
+<img src="https://i.imgur.com/jQIT4ZB.jpg" width="100%">
 <br>
 <br>
 
@@ -15,15 +15,19 @@
 <br>
 
 ### Home Page
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/Home.png?raw=true" width="90%">
+<img src="https://i.imgur.com/ksX1ACc.jpg" width="50%">
 
-### Create Post Page
+### Create Post Page (Upload file)
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/CreatePost.png?raw=true" width="90%">
+<img src="https://i.imgur.com/Cnr0nz9.jpg" width="50%">
 
-### Post Detail Page
+### Create Post Page (Fill form)
 
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/uiflow/PostDetail.png?raw=true" width="90%">
+<img src="https://i.imgur.com/Vdfj3QV.jpg" width="50%">
+
+### Create Post Page (Preview post)
+
+<img src="https://i.imgur.com/KzgfgNV.jpg" width="50%">
 <br>
 <br>
 
