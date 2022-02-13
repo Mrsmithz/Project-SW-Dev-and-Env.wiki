@@ -1,6 +1,8 @@
 ## 1. Home Page
 &emsp; เมื่อทำการ Login เข้าสู่ระบบแล้ว User จะเข้ามาที่หน้า Home และจะมีปุ่มสร้างโพสต์อยู่มุมขวาล่างของจอ
 
+<img src="https://i.imgur.com/OFrkL5x.png" width="70%">
+
 ## 2. Create Post Page (Upload File)
 &emsp; หลังจากทำการเข้ามาในหน้าสร้างโพสต์ ระบบจะให้ User ใส่ไฟล์ PDF เพื่อที่จะนำไปใช้ต่อ
 
