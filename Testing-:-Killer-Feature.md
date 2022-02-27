@@ -58,6 +58,4 @@ yarn run unit-test
 <img src="https://imgur.com/kpSkKg6.jpg" />
 <br> <br>
 
-### Unit Test Result :
-
 # Backend
