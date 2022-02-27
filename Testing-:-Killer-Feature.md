@@ -2,6 +2,11 @@
 
 ### Unit Test
 
+```
+cd frontend
+yarn run unit-test
+```
+
 เราได้มีการทำ Unit Test โดยอิงตาม Acceptance Test ในทุกๆข้อ เราจึงทำการ Test ในทุกๆ Condition ของการ Validate ต่างๆ ดังนี้
 <ul>
   <li>การอัพโหลดไฟล์เอกสาร
@@ -14,5 +19,42 @@
   </li>
 </ul>
 <img src="https://imgur.com/y7bsSdR.jpg" />
+<br> <br>
+
+<ul>
+  <li>การตรวจสอบชื่อโพสต์
+     <ul>
+      <li>Case กรอกชื่อโพสต์ที่มีขนาดไม่น้อยกว่า 3 ตัวอักษร และไม่เกิน 40 ตัวอักษร</li>
+      <li>Case กรอกชื่อโพสต์น้อยกว่า 3 ตัวอักษร</li>
+      <li>Case กรอกชื่อโพสต์เกิน 40 ตัวอักษร</li>
+    </ul>
+  </li>
+</ul>
+<img src="https://imgur.com/lugMUKm.jpg" />
+<br> <br>
+
+<ul>
+  <li>การอัพโหลดรูป Preview
+     <ul>
+      <li>Case อัพโหลดไฟล์เป็นไฟล์ .jpg</li>
+      <li>Case อัพโหลดไฟล์เป็นไฟล์ .png</li>
+      <li>Case อัพโหลดไฟล์เป็นไฟล์ .pdf</li>
+      <li>Case อัพโหลดไฟล์เป็นไฟล์ .txt</li>
+    </ul>
+  </li>
+</ul>
+<img src="https://imgur.com/IFvATrQ.jpg" />
+<br> <br>
+
+<ul>
+  <li>การตรวจสอบชื่อแท๊ก (Tag)
+     <ul>
+      <li>Case กรอกชื่อแท๊กที่มีขนาดไม่น้อยกว่า 2 ตัวอักษร และไม่เกิน 15 ตัวอักษร</li>
+      <li>Case กรอกชื่อแท๊กน้อยกว่า 2 ตัวอักษร</li>
+      <li>Case กรอกชื่อแท๊กเกิน 15 ตัวอักษร</li>
+    </ul>
+  </li>
+</ul>
+<img src="https://imgur.com/kpSkKg6.jpg" />
 
 ## Backend
