@@ -10,6 +10,9 @@
 ### Unit Test Result
 <img src="https://imgur.com/u8COrGP.jpg" />
 
+### Component Test Result
+### End to end Test Result
+
 # Line change & Commit 
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
