@@ -17,7 +17,16 @@
 ### Component Test Result
 ### End to End Test Result
 
-# Line change & Commit 
+# Line change & Commit (Wiki)
+| No. | Name | Line Change (%) | No. of Commit (%) |
+|---- |-------------| :-----: | :------: |
+|  1  | Fyefee | xx% | xx% |
+|  2  | NattawatSs9    | xx% | xx% |
+|  3  | Mrsmithz   | xx% | xx% |
+|  4  | TeerapatEarth | xx% | xx% |
+|  5  | gwattana | xx% | xx% |
+
+# Line change & Commit (Code)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
 |  1  | Fyefee | xx% | xx% |
