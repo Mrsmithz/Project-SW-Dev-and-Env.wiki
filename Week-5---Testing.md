@@ -7,7 +7,7 @@
 yarn run unit-test
 ```
 # Testing strategies
-* [Frontend](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Testing-strategies)
+* [Frontend](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Testing-Strategies-(Frontend))
 * [Backend]()
 
 # Testing for your project
