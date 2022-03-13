@@ -65,7 +65,7 @@ cd frontend
 yarn run coponent-test
 ```
 
-เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆที่เกี่ยวข้องกับ Killer Feature ดังนี้
+เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆของ Create Post Feature ดังนี้
 
 <ul>
   <li>ทดสอบว่าสามารถเรียก หน้า Create Post ได้อย่างถูกต้อง</li>
@@ -80,7 +80,7 @@ cd frontend
 yarn run e2e-test
 ```
 
-เราได้มีการทำ End-to-End Test เป็นการทดสอบการสร้างโพสต์ตั้งแต่ต้นจนจบ
+เราได้มีการทำ End-to-End Test เป็นการทดสอบ Create Post Feature ตั้งแต่ต้นจนจบ
 
 <ul>
   <li>กดปุ่มสร้างโพสต์</li>
