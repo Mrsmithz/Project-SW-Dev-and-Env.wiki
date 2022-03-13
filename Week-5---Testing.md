@@ -36,8 +36,8 @@ yarn run unit-test
 # Line change & Commit (Code)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
-|  1  | Fyefee | xx% | xx% |
-|  2  | NattawatSs9    | xx% | xx% |
-|  3  | Mrsmithz   | xx% | xx% |
-|  4  | TeerapatEarth | xx% | xx% |
-|  5  | gwattana | xx% | xx% |
+|  1  | Fyefee | 19% | 17% |
+|  2  | NattawatSs9    | 23% | 13% |
+|  3  | Mrsmithz   | 24% | 12% |
+|  4  | TeerapatEarth | 19% | 34% |
+|  5  | gwattana | 15% | 24% |
