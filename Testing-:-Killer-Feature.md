@@ -90,6 +90,7 @@ yarn run e2e-test
 </ul>
 
 <img src="https://i.imgur.com/f5V62Yy.png" />
+<img src="https://i.imgur.com/Vjk7YKD.png" />
 <br> <br>
 
 
