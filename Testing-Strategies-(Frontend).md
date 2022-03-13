@@ -47,25 +47,13 @@
 
 ## Coponents Test
 
-```
-cd frontend
-yarn run coponent-test
-```
-
 เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆของ Create Post Feature ดังนี้
 
 <ul>
   <li>ทดสอบว่าสามารถเรียก หน้า Create Post ได้อย่างถูกต้อง</li>
 </ul>
-<img src="https://i.imgur.com/BEYv97L.png" />
-<br> <br>
 
 ## End-to-End Test
-
-```
-cd frontend
-yarn run e2e-test
-```
 
 เราได้มีการทำ End-to-End Test เป็นการทดสอบ Create Post Feature ตั้งแต่ต้นจนจบ
 
@@ -75,10 +63,5 @@ yarn run e2e-test
   <li>กรอกฟอร์มทั้งหมด</li>
   <li>กดปุ่ม Finish</li>
 </ul>
-
-<img src="https://i.imgur.com/CxldD45.png" />
-<img src="https://i.imgur.com/Vriw2la.png" />
-<br> <br>
-
 
 # Backend
