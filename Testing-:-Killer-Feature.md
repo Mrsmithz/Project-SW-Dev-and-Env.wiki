@@ -73,7 +73,7 @@ yarn run coponent-test
 <img src="https://i.imgur.com/BEYv97L.png" />
 
 
-##End-to-End Test
+## End-to-End Test
 
 ```
 cd frontend
