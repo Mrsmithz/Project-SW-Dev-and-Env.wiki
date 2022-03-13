@@ -66,6 +66,10 @@ yarn run coponent-test
 ```
 
 เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆที่เกี่ยวข้องกับ Killer Feature ดังนี้
+
+<ul>
+  <li>ทดสอบว่าสามารถเรียก หน้า Create Post ได้อย่างถูกต้อง</li>
+</ul>
 <img src="https://i.imgur.com/BEYv97L.png" />
 
 # Backend
