@@ -27,11 +27,11 @@ yarn run unit-test
 # Line change & Commit (Wiki)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
-|  1  | Fyefee | xx% | xx% |
-|  2  | NattawatSs9    | xx% | xx% |
-|  3  | Mrsmithz   | xx% | xx% |
-|  4  | TeerapatEarth | xx% | xx% |
-|  5  | gwattana | xx% | xx% |
+|  1  | Fyefee | 22% | 23% |
+|  2  | NattawatSs9    | 19% | 21% |
+|  3  | Mrsmithz   | 21% | 24% |
+|  4  | TeerapatEarth | 19% | 17% |
+|  5  | gwattana | 19% | 14% |
 
 # Line change & Commit (Code)
 | No. | Name | Line Change (%) | No. of Commit (%) |
