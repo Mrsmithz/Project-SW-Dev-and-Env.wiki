@@ -65,4 +65,7 @@ cd frontend
 yarn run coponent-test
 ```
 
+เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆที่เกี่ยวข้องกับ Killer Feature ดังนี้
+<img src="https://i.imgur.com/BEYv97L.png" />
+
 # Backend
