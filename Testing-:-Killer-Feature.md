@@ -71,7 +71,7 @@ yarn run coponent-test
   <li>ทดสอบว่าสามารถเรียก หน้า Create Post ได้อย่างถูกต้อง</li>
 </ul>
 <img src="https://i.imgur.com/BEYv97L.png" />
-
+<br> <br>
 
 ## End-to-End Test
 
@@ -88,5 +88,9 @@ yarn run e2e-test
   <li>กรอกฟอร์มทั้งหมด</li>
   <li>กดปุ่ม Finish</li>
 </ul>
+
+<img src="https://i.imgur.com/f5V62Yy.png" />
+<br> <br>
+
 
 # Backend
