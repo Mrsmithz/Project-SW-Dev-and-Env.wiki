@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/lc3Oub7.png" width="80%">
+<img src="https://i.imgur.com/lc3Oub7.png" width="100%">
 
 ### HTML Protocal
 * เป็นส่วนที่ใช้ Render หน้า UI ออกมาเพื่อแสดงให้ผู้ใช้สามารถเห็นได้
