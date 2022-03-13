@@ -62,7 +62,7 @@ yarn run unit-test
 
 ```
 cd frontend
-yarn run coponent-test
+yarn run component-test
 ```
 
 เราได้มีการทำ Component Test เป็นการทดสอบ component หลักๆของ Create Post Feature ดังนี้
