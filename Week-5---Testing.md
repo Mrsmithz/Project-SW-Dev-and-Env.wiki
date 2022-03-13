@@ -19,6 +19,8 @@ yarn run unit-test
 <img src="https://imgur.com/u8COrGP.jpg" />
 
 ### Component Test Result
+<img src="https://i.imgur.com/JxdFhbx.png" />
+
 ### End to End Test Result
 
 # Line change & Commit (Wiki)
