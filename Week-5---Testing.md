@@ -22,6 +22,7 @@ yarn run unit-test
 <img src="https://i.imgur.com/JxdFhbx.png" />
 
 ### End to End Test Result
+<img src="https://i.imgur.com/8eHL6IA.png" />
 
 # Line change & Commit (Wiki)
 | No. | Name | Line Change (%) | No. of Commit (%) |
