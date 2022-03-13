@@ -1,13 +1,6 @@
-## Testing Strategies (Frontend)
-
 # Frontend
 
 ## Unit Test
-
-```
-cd frontend
-yarn run unit-test
-```
 
 เราได้มีการทำ Unit Test โดยอิงตาม Acceptance Test ในทุกๆข้อ เราจึงทำการ Test ในทุกๆ Condition ของการ Validate ต่างๆ ดังนี้
 <ul>
@@ -20,8 +13,6 @@ yarn run unit-test
     </ul>
   </li>
 </ul>
-<img src="https://imgur.com/y7bsSdR.jpg" />
-<br> <br>
 
 <ul>
   <li>การตรวจสอบชื่อโพสต์
@@ -32,8 +23,6 @@ yarn run unit-test
     </ul>
   </li>
 </ul>
-<img src="https://imgur.com/lugMUKm.jpg" />
-<br> <br>
 
 <ul>
   <li>การอัพโหลดรูป Preview
@@ -45,8 +34,6 @@ yarn run unit-test
     </ul>
   </li>
 </ul>
-<img src="https://imgur.com/IFvATrQ.jpg" />
-<br> <br>
 
 <ul>
   <li>การตรวจสอบชื่อแท๊ก (Tag)
@@ -57,8 +44,6 @@ yarn run unit-test
     </ul>
   </li>
 </ul>
-<img src="https://imgur.com/kpSkKg6.jpg" />
-<br> <br>
 
 ## Coponents Test
 
