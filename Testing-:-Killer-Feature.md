@@ -4,6 +4,7 @@
 
 ```
 cd frontend
+yarn
 yarn run unit-test
 ```
 
@@ -62,6 +63,7 @@ yarn run unit-test
 
 ```
 cd frontend
+yarn
 yarn run component-test
 ```
 
@@ -80,6 +82,7 @@ yarn run component-test
 
 ```
 cd frontend
+yarn
 yarn dev
 yarn run e2e-test
 ```
