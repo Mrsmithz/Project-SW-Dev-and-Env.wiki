@@ -40,4 +40,4 @@ yarn run unit-test
 |  2  | NattawatSs9    | 23% | 13% |
 |  3  | Mrsmithz   | 24% | 12% |
 |  4  | TeerapatEarth | 19% | 34% |
-|  5  | gwattana | 4% | 14% |
+|  5  | gwattana | 4% | 1% |
