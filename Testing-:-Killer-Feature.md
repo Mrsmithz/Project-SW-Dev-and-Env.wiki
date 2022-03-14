@@ -75,9 +75,8 @@ yarn run component-test
 
 ## End-to-End Test
 
-> หมายเหตุ ใช้ yarn dev เพื่อรัน frontend ทำให้สามารถรัน puppeteer ในการทำ e2e ได้
-<br>
-> หมายเหตุ 2 หลังจากใช้ yarn dev แล้ว รอซักครู่ก่อนที่จะรันคำสั่งถัดไป
+###### หมายเหตุ ใช้ yarn dev เพื่อรัน frontend ทำให้สามารถรัน puppeteer ในการทำ e2e ได้
+###### หมายเหตุ 2 หลังจากใช้ yarn dev แล้ว รอซักครู่ก่อนที่จะรันคำสั่งถัดไป
 
 ```
 cd frontend
