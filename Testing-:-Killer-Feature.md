@@ -75,12 +75,14 @@ yarn run component-test
 
 ## End-to-End Test
 
+###### หมายเหตุ ใช้ yarn dev เพื่อรัน frontend ทำให้สามารถรัน puppeteer ในการทำ e2e ได้
+###### หมายเหตุ 2 หลังจากใช้ yarn dev แล้ว รอซักครู่ก่อนที่จะรันคำสั่งถัดไป
+
 ```
 cd frontend
 yarn dev
 yarn run e2e-test
 ```
-###### หมายเหตุ ใช้ yarn dev เพื่อรัน frontend ทำให้สามารถรัน puppeteer ในการทำ e2e ได้
 
 เราได้มีการทำ End-to-End Test เป็นการทดสอบ Create Post Feature ตั้งแต่ต้นจนจบ
 
