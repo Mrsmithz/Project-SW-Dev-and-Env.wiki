@@ -37,7 +37,7 @@ yarn run unit-test
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
 |  1  | Fyefee | 19% | 17% |
-|  2  | NattawatSs9    | 23% | 13% |
-|  3  | Mrsmithz   | 24% | 12% |
-|  4  | TeerapatEarth | 19% | 34% |
-|  5  | gwattana | 1% | 11% |
+|  2  | NattawatSs9    | 15% | 23% |
+|  3  | Mrsmithz   | 23% | 11% |
+|  4  | TeerapatEarth | 19% | 33% |
+|  5  | gwattana | 24% | 16% |
