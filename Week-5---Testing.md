@@ -24,7 +24,7 @@ yarn run unit-test
 ### End to End Test Result
 <img src="https://i.imgur.com/8eHL6IA.png" />
 
-# Line change & Commit (Wiki)
+# Line change & Commit (Code)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
 |  1  | Fyefee | 22% | 23% |
@@ -33,11 +33,11 @@ yarn run unit-test
 |  4  | TeerapatEarth | 19% | 17% |
 |  5  | gwattana | 19% | 14% |
 
-# Line change & Commit (Code)
+# Line change & Commit (Wiki)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
 |  1  | Fyefee | 19% | 17% |
 |  2  | NattawatSs9    | 23% | 13% |
 |  3  | Mrsmithz   | 24% | 12% |
 |  4  | TeerapatEarth | 19% | 34% |
-|  5  | gwattana | 15% | 24% |
+|  5  | gwattana | 24% | 14% |
