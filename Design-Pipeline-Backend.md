@@ -1,4 +1,5 @@
-<img src="https://i.imgur.com/oxX8sll.png" width="100%">
+<img src="https://i.imgur.com/oxX8sll.png" width="80%">
+
 # Pull Code
 ```
 stage('Pull code from branch main') {
