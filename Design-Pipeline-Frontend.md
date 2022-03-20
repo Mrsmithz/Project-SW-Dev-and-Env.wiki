@@ -100,6 +100,3 @@ Stage 8 Deploy โปรเจค
 ```
 ```
 Stage 9 ทำการ run E2E test
-# Notification
-```
-```
