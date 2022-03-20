@@ -24,12 +24,6 @@ Stage 2 ทำการ download dependency
 # Run Component Test
 ```
 ```
-# Run E2E Test
-```
-```
 # Deploy
-```
-```
-# Notification
 ```
 ```
