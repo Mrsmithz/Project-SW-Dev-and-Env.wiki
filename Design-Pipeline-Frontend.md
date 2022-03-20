@@ -83,22 +83,26 @@ stage('Create component test report') {
 ```
 Stage 6 สร้าง component test report
 
-# Build
+# Run E2E test
 ```
-stage('Build') {
+stage('Run E2E test') {
     steps {
         dir('frontend') {
-            sh 'yarn build'
+            sh 'yarn run e2e-test'
         }
     }
 }
 ```
-Stage 7 ทำการ build โปรเจค
-# Deploy
+Stage 7 ทำการ run E2E test
+# Create E2E Test report
 ```
+stage('Create E2E test report') {
+    steps {
+        dir('frontend') {
+            sh 'yarn run e2e-test 2> reports/e2e.txt'
+            publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'reports', reportFiles: 'e2e.txt', reportName: 'E2E Test Report', reportTitles: 'E2E Test Report'])
+        }
+    }
+}
 ```
-Stage 8 Deploy โปรเจค
-# Run E2E Test
-```
-```
-Stage 9 ทำการ run E2E test
+Stage 8 ทำการสร้าง E2E test report
