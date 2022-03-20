@@ -1,7 +1,8 @@
 <img src="https://i.imgur.com/T138Mj6.png" width="100%">
 
 # Pull Code
-``
+
+```
 stage('Pull code from branch main') {
     steps {
         git branch: 'main', url: 'https://github.com/Mrsmithz/Project-SW-Dev-and-Env.git'
