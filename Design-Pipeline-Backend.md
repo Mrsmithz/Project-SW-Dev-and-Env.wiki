@@ -1,3 +1,4 @@
+<img src="https://i.imgur.com/oxX8sll.png" width="100%">
 # Pull Code
 ```
 stage('Pull code from branch main') {
