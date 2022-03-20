@@ -103,4 +103,3 @@ Stage 9 ทำการ run E2E test
 # Notification
 ```
 ```
-Stage 10 ทำการแจ้งเตือน
