@@ -1,4 +1,3 @@
 - API name, endpoint
 - Request
-- Response- Request
 - Response
