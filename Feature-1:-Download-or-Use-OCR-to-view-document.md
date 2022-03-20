@@ -1,5 +1,6 @@
 &emsp; Feature นี้มีไว้เพื่อให้ผู้ใช้ที่ต้องการดูหรือดาวน์โหลดไฟล์ใน Post ที่สร้างไว้โดยผู้ใช้คนอื่นหรือที่ตนเองสร้างไว้ โดยสามารถเลือกได้ว่าจะต้องการ Download ไฟล์เป็นรูปแบบต้นฉบับหรือรูปแบบ OCR
 # User Flow
+
 <br>
 <img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_1.jpg?raw=true" width="100%">
 <br>
