@@ -7,8 +7,14 @@ Task4
 * [Backend]()
 * Instruction
 ```
+// Change directory and install dependency
+cd frontend
+yarn install
+
 // Frontend Testing
 yarn run unit-test
+yarn run component-test
+yarn run e2e-test
 ```
 # Testing strategies
 * [Frontend](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Testing-Strategies-(Frontend))
