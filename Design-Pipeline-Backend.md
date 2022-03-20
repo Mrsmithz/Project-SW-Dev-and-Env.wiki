@@ -12,7 +12,7 @@ Stage 1 Pull Code มาจาก Branch main
 stage('Download dependency') {
     steps {
         dir('backend') {
-            sh 'yarn install'
+            sh 'npm install'
         }
     }
 }
