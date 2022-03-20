@@ -106,3 +106,14 @@ stage('Create E2E test report') {
 }
 ```
 Stage 8 ทำการสร้าง E2E test report
+# Build
+```
+stage('Build') {
+    steps {
+        dir('frontend') {
+            sh 'yarn build'
+        }
+    }
+}
+```
+Stage 9 ทำการ build
