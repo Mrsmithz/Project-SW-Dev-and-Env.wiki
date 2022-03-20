@@ -18,12 +18,32 @@ stage('Download dependency') {
 }
 ```
 Stage 2 ทำการ download dependency
+
 # Run Unit Test
 ```
+stage('Run unit test') {
+    steps {
+        dir('backend') {
+            sh 'npm run test'
+        }
+    }
+}
 ```
-# Run Component Test
+Stage 3 ทำการ run unit test
+# Create unit test report
 ```
+stage('Create unit test report') {
+    steps {
+        dir('backend') {
+            script {
+                if (!fileExists('reports')) {
+                    sh 'mkdir reports'
+                }
+            }
+            sh 'npm run test 2> reports/unit.txt'
+            publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'reports', reportFiles: 'unit.txt', reportName: 'Unit Test Report', reportTitles: 'Unit Test Report'])
+        }
+    }
+}
 ```
-# Deploy
-```
-```
+Stage 4 ทำการสร้าง unit test report
