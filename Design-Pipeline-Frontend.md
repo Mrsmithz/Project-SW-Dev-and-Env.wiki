@@ -47,6 +47,15 @@ stage('Create unit test report') {
 ```
 
 # Build
+```
+stage('Build') {
+            steps {
+                dir('frontend') {
+                    sh 'yarn build'
+                }
+            }
+        }
+```
 # Deploy
 # Run E2E Test
 # Notification
