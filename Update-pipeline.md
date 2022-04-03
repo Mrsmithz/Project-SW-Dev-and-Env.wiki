@@ -5,14 +5,14 @@
 * Frontend
 
 | Data | Build | Build success | Build failure
-|----|----|-----|----|
-|2022/04/03|
+|----|:----:|:---:|:---:|
+|2022/04/03| 15 | 1 | 14 | 
 
 * Backend
 
 | Data | Build | Build success | Build failure
-|----|----|-----|----|
-|2022/04/03|
+|----|:----:|:-----:|:----:|
+|2022/04/03| 6 | 4 | 2 |
 # Docker Image
 * Frontend
 * Backend https://hub.docker.com/r/teerapatearth/team-15-backend
