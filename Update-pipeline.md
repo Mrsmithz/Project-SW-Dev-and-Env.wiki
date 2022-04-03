@@ -14,7 +14,7 @@
 |----|:----:|:-----:|:----:|
 |2022/04/03| 6 | 4 | 2 |
 # Docker Image
-* Frontend
+* Frontend https://hub.docker.com/r/teerapatearth/team-15-frontend
 * Backend https://hub.docker.com/r/teerapatearth/team-15-backend
 # Docker
 * [สรุปการสร้าง Dockerfile](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/สรุปการสร้าง-Dockerfile)
