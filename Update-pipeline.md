@@ -1,10 +1,10 @@
 # pipeline in http://128.199.188.21:8080/
-* Frontend (team-15-frontend)
-* Backend (team-15-backend)
+* Frontend (team-15-frontend) http://128.199.188.21:8080/job/team-15-frontend/
+* Backend (team-15-backend) http://128.199.188.21:8080/job/team-15-backend/
 # Auto Build Summary
 # Docker Image
 * Frontend
-* Backend
+* Backend https://hub.docker.com/r/teerapatearth/team-15-backend
 # Docker
 * สรุปการสร้าง Dockerfile
 * สรุป Best Practices for writing Dockerfiles ที่ทีมใช้
