@@ -1,4 +1,4 @@
-# pipeline in http://128.199.188.21:8080/
+# Pipeline
 * Frontend (team-15-frontend) http://128.199.188.21:8080/job/team-15-frontend/
 * Backend (team-15-backend) http://128.199.188.21:8080/job/team-15-backend/
 # Auto Build Summary
