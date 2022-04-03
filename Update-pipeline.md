@@ -4,13 +4,13 @@
 # Auto Build Summary
 * Frontend
 
-| Data | Build | Build success | Build failure
+| Date | Build | Build success | Build failure
 |----|:----:|:---:|:---:|
 |2022/04/03| 15 | 1 | 14 | 
 
 * Backend
 
-| Data | Build | Build success | Build failure
+| Date | Build | Build success | Build failure
 |----|:----:|:-----:|:----:|
 |2022/04/03| 6 | 4 | 2 |
 # Docker Image
