@@ -30,8 +30,8 @@
 # Line change & Commit (Wiki)
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
-|  1  | Fyefee | 16% | 19% |
-|  2  | NattawatSs9    | 18% | 20% |
-|  3  | Mrsmithz   | 20% | 22% |
+|  1  | Fyefee | 15% | 19% |
+|  2  | NattawatSs9    | 19% | 21% |
+|  3  | Mrsmithz   | 19% | 21% |
 |  4  | TeerapatEarth | 24% | 20% |
 |  5  | gwattana | 22% | 19% |
