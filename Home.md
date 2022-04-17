@@ -16,4 +16,4 @@
 * [Week 6 - Pipeline](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-6---Pipeline)
 * [Week 7 - Update pipeline](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Update-pipeline)
 * [Week 8 - Deployment](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Deployment)
-* [Week 9]()
+* [Week 9](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-9)
