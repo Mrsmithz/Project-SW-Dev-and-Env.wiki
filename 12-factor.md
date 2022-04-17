@@ -1,4 +1,4 @@
-#### 12 Factor
+## 12 Factor
 1. Codebase
 ควรใช้ Codebase เดียวกัน หรือมีลักษณะแบบ 1 ต่อ 1 ระหว่าง Codebase และ App เสมอ
 
@@ -39,7 +39,7 @@ Application ควรทำงานแบบ Stateless Process คือ จะ
 12. Admin processes
 เตรียมคำสั่งสำหรับงานแอดมินเพื่อสร้าง Process ที่ใช้ Release เดียวกับแอปพลิเคชัน
 
-#### ตัวอย่างการนำไปใช้ 12-Factor
+## ตัวอย่างการนำไปใช้ 12-Factor
 
 1. Codebase 
 ใช้ Git Version Control ในการทำงาน
