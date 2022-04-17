@@ -18,11 +18,11 @@
 
 | No. | Name | Line Change (%) | No. of Commit (%) |
 |---- |-------------| :-----: | :------: |
-|  1  | Fyefee | 33% | 24% |
-|  2  | NattawatSs9    | 16% | 23% |
-|  3  | Mrsmithz   | 19% | 23% |
-|  4  | TeerapatEarth | 17% | 17% |
-|  5  | gwattana | 16% | 11% |
+|  1  | Fyefee | 31% | 23% |
+|  2  | NattawatSs9    | 15% | 21% |
+|  3  | Mrsmithz   | 18% | 24% |
+|  4  | TeerapatEarth | 15% | 18% |
+|  5  | gwattana | 21% | 13% |
 
 # Docker security & 12-factor
 * [Top 10 :: Docker security](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Top-10-::-Docker-security)
