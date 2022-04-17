@@ -3,8 +3,8 @@
 * Backend (team-15-backend) http://128.199.188.21:8080/job/team-15-backend/
 
 # New feature
-# Top 10 :: Docker security จาก OWASP
-# 12-factor with Docker
+* [Top 10 :: Docker security]()
+* [12-factor]()
 
 # Auto Build Summary
 
