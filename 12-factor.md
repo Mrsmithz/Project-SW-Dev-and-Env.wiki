@@ -14,9 +14,9 @@
 5. Build, Release, Run
 เมื่อ Source Code พร้อมที่จะ Deploy แล้ว เราก็จะทำ 3 ขั้นตอน โดยแบ่งเป็น
 
-# Build stage — คือ แปลงจาก Source Code ไปเป็นซอฟต์แวร์ที่พร้อมจะทำงาน (executable)
-# Release stage — คือ นำซอฟต์แวร์ที่ได้จากขั้นตอน Build มารวมกับ Config เพื่อเตรียมนำไปใช้งาน
-# Run stage (หรือ “runtime”) — นำซอฟต์แวร์ไปใช้งานใน Environment ต่างๆ
+* Build stage — คือ แปลงจาก Source Code ไปเป็นซอฟต์แวร์ที่พร้อมจะทำงาน (executable)
+* Release stage — คือ นำซอฟต์แวร์ที่ได้จากขั้นตอน Build มารวมกับ Config เพื่อเตรียมนำไปใช้งาน
+* Run stage (หรือ “runtime”) — นำซอฟต์แวร์ไปใช้งานใน Environment ต่างๆ
 
 6. Processes Application
 Application ควรทำงานแบบ Stateless Process คือ จะไม่เก็บข้อมูลบน Server แต่หากจำเป็นต้องเก็บ ต้องทำ Backing Services เก็บข้อมูลแทน
