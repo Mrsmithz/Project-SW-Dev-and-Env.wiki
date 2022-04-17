@@ -3,6 +3,7 @@
 * Backend (team-15-backend) http://128.199.188.21:8080/job/team-15-backend/
 
 # New feature
+* [Feature: Feedback Post](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Feature-3:-Feedback-Post)
 
 # Docker security & 12-factor
 * [Top 10 :: Docker security](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Top-10-::-Docker-security)
